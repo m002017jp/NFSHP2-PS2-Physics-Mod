@@ -23,7 +23,10 @@ Already using another of my mods ([Weather](https://github.com/m002017jp/NFSHP2-
 The PC and the PlayStation 2 version of the game drive differently. This mod changes tires, steering, sliding, down force, and collisions so that the PC game comes close to the feel of the PS2 version.
 
 - **Quick steering:** the car answers the wheel at once, and countersteering follows the slide.
-- **Slides you can hold:** *Classic* mode helps you catch the car. *Extreme* mode has more grip and no help.
+- **Slides you can hold, in two handling modes.** They are the two modes of the PS2 version:
+  - *Classic* (default): the rear slides out easily, and the car then helps you straighten it.
+  - *Extreme*: more grip, but no help. Catch the slide yourself, or the car spins.
+  - To switch, open `Mod\ps2physics\NFSHP2-ps2physics.ini` and set `Model=1` for Classic or `Model=2` for Extreme. It works while you play, about two seconds after you save the file. It is mainly about your own car; in *Extreme*, the other cars get slightly softer tires, too.
 - **Steering while you brake:** the foot brake no longer locks your front wheels so easily. The handbrake still locks the rear ones.
 - **More down force:** the car stays planted at high speed.
 - **Calmer collisions:** touching a wall, a car, or a sign turns your car less.
@@ -88,7 +91,10 @@ The mod writes no log to your disk while you play. If the game crashes with an e
 PC 版と PlayStation 2 版では、車の動きが違います。この MOD はタイヤ、ステアリング、ドリフト、ダウンフォース、衝突を変えて、PC 版の走りを **PS2 版に近い感覚**にします。
 
 - **すばやいステアリング：** ハンドルにすぐ反応し、カウンターは滑りに合わせて当たります。
-- **コントロールできるドリフト：** *Classic* は車が立て直しを助けます。*Extreme* はグリップが高く、補助はありません。
+- **コントロールできるドリフト、2 つのハンドリングモード。** PS2 版にある 2 つのモードです：
+  - *Classic*（初期値）：リアが滑りやすく、滑ったあとは車が立て直しを助けます。
+  - *Extreme*：グリップは高めですが、補助はありません。自分でカウンターを当てないとスピンします。
+  - 切り替え：`Mod\ps2physics\NFSHP2-ps2physics.ini` を開き、`Model=1`（Classic）か `Model=2`（Extreme）にします。プレイ中でも、保存して約 2 秒で反映されます。主に自分の車の設定ですが、*Extreme* ではほかの車のタイヤも少し柔らかくなります。
 - **ブレーキ中も曲がれる：** 強く踏んでも前輪がロックしにくくなります。ハンドブレーキは今までどおり後輪をロックします。
 - **強めのダウンフォース：** 高速でも車が安定します。
 - **おだやかな衝突：** 壁、車、看板に触れても向きが変わりにくくなります。
@@ -126,7 +132,10 @@ PC 版と PlayStation 2 版では、車の動きが違います。この MOD は
 PC 版和 PlayStation 2 版的行車感受不同。這個 mod 調整輪胎、轉向、甩尾、下壓力與碰撞，讓 PC 版帶來**近似 PS2 版的駕駛體驗**。
 
 - **反應快的轉向：** 方向盤一打車子就有反應，反打會跟著側滑。
-- **控得住的甩尾：** *Classic* 模式會幫你把車收回來；*Extreme* 模式抓地較高，沒有輔助。
+- **控得住的甩尾，有兩種操控模式。** 就是 PS2 版裡的那兩種：
+  - *Classic*（預設）：車尾容易甩開，甩開後車子會幫你拉正。
+  - *Extreme*：抓地較高，但沒有輔助，要自己反打收車，不然會打轉。
+  - 切換方法：打開 `Mod\ps2physics\NFSHP2-ps2physics.ini`，把 `Model` 改成 `1`（Classic）或 `2`（Extreme）。遊玩中也能改，存檔後約兩秒生效。主要影響你自己的車；選 *Extreme* 時，其他車的輪胎也會稍微變軟。
 - **煞車時仍能轉向：** 重踩煞車時，前輪不容易鎖死；拉手煞仍會鎖住後輪。
 - **較強的下壓力：** 高速時車子更穩。
 - **較溫和的碰撞：** 擦到牆、車或路牌時，車頭較不容易被帶偏。
