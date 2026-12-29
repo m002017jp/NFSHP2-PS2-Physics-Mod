@@ -24,12 +24,13 @@ The PC and the PlayStation 2 version of the game drive differently. This mod cha
 
 - **Quick steering:** the car answers the wheel at once, and countersteering follows the slide.
 - **Slides you can hold:** *Classic* mode helps you catch the car. *Extreme* mode has more grip and no help.
+- **Steering while you brake:** the foot brake no longer locks your front wheels so easily. The handbrake still locks the rear ones.
 - **More down force:** the car stays planted at high speed.
 - **Calmer collisions:** touching a wall, a car, or a sign turns your car less.
 - **Rivals, police, and traffic** are included. Each group has its own switches.
 - Settings can be changed while you play.
 
-The mod aims to come close to the PS2 version, not to copy it: engines, gears, brakes, and suspension are still those of the PC game, so some things will feel different.
+The mod aims to come close to the PS2 version, not to copy it: engines, gears, brake power, and suspension are still those of the PC game, so some things will feel different.
 
 What rivals and police decide is not changed. For that there is a separate mod, [PS2 AI](https://github.com/m002017jp/NFSHP2-PS2-AI-Mod). Each works without the other. Nothing outside the `Mod` folder is changed.
 
@@ -88,12 +89,13 @@ PC 版と PlayStation 2 版では、車の動きが違います。この MOD は
 
 - **すばやいステアリング：** ハンドルにすぐ反応し、カウンターは滑りに合わせて当たります。
 - **コントロールできるドリフト：** *Classic* は車が立て直しを助けます。*Extreme* はグリップが高く、補助はありません。
+- **ブレーキ中も曲がれる：** 強く踏んでも前輪がロックしにくくなります。ハンドブレーキは今までどおり後輪をロックします。
 - **強めのダウンフォース：** 高速でも車が安定します。
 - **おだやかな衝突：** 壁、車、看板に触れても向きが変わりにくくなります。
 - **ライバル、警察、一般車**も対象です。種類ごとに切り替えられます。
 - 設定はプレイ中に変更できます。
 
-目指しているのは PS2 版に近い体験で、完全な再現ではありません。エンジン、ギア、ブレーキ、サスペンションは PC 版のままなので、違いを感じる部分もあります。
+目指しているのは PS2 版に近い体験で、完全な再現ではありません。エンジン、ギア、ブレーキの強さ、サスペンションは PC 版のままなので、違いを感じる部分もあります。
 
 ライバルと警察の判断は変えません。そちらは別の MOD、[PS2 AI](https://github.com/m002017jp/NFSHP2-PS2-AI-Mod) です。どちらも単独で動きます。`Mod` フォルダーの外のファイルは変更しません。
 
@@ -125,12 +127,13 @@ PC 版和 PlayStation 2 版的行車感受不同。這個 mod 調整輪胎、轉
 
 - **反應快的轉向：** 方向盤一打車子就有反應，反打會跟著側滑。
 - **控得住的甩尾：** *Classic* 模式會幫你把車收回來；*Extreme* 模式抓地較高，沒有輔助。
+- **煞車時仍能轉向：** 重踩煞車時，前輪不容易鎖死；拉手煞仍會鎖住後輪。
 - **較強的下壓力：** 高速時車子更穩。
 - **較溫和的碰撞：** 擦到牆、車或路牌時，車頭較不容易被帶偏。
 - **對手、警車、一般車**也包含在內，每一種都能分開開關。
 - 遊玩中就能改設定。
 
-目標是接近 PS2 版的體驗，不是完全重現。引擎、檔位、煞車和懸吊仍是 PC 版的，所以有些地方感覺會不一樣。
+目標是接近 PS2 版的體驗，不是完全重現。引擎、檔位、煞車力道和懸吊仍是 PC 版的，所以有些地方感覺會不一樣。
 
 對手和警車的判斷不變，那部分是另一個 mod：[PS2 AI](https://github.com/m002017jp/NFSHP2-PS2-AI-Mod)。兩個 mod 都能單獨使用。不修改 `Mod` 資料夾以外的檔案。
 
